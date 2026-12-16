@@ -1,46 +1,25 @@
-<div align="center">
+# ReelNova
 
-# 🎬 ReelNova
+**Movie and TV discovery** · [Achraf Chibane](https://github.com/achrafdev89)
 
-### Discover Movies. Experience Cinema.
+Browse trending titles, filter by genre, and open a movie to explore its cast and trailer. Favorites stay in your browser between visits.
 
-A premium, cinematic movie & TV discovery app built with **Next.js 14**, **Tailwind CSS**, and the **TMDB API**.
+[**Open live app**](https://reelnova-coral.vercel.app) · [Watch walkthrough](https://raw.githubusercontent.com/achrafdev89/reelnova/main/docs/demo.gif) · [Screenshots](#screenshots)
 
-![Next.js](https://img.shields.io/badge/Next.js-14-000000?style=for-the-badge&logo=next.js)
-![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-3-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-11-FF0050?style=for-the-badge&logo=framer)
-![License](https://img.shields.io/badge/License-MIT-7C3AED?style=for-the-badge)
+Next.js · React · Tailwind CSS · Framer Motion · TMDB
 
-**[🌐 Live Demo](https://reelnova-coral.vercel.app)**
+## Demo
 
-![ReelNova](docs/screenshots/01-home.png)
+Search for a film, open its detail page, then save it and check Favorites.
 
-</div>
+[![Animated ReelNova walkthrough](docs/demo.gif)](https://raw.githubusercontent.com/achrafdev89/reelnova/main/docs/demo.gif)
 
----
+## Screenshots
 
-## ✨ Overview
-
-ReelNova is a design-forward, fully responsive frontend for browsing movies and TV shows. It pulls live data from [The Movie Database (TMDB)](https://www.themoviedb.org) and wraps it in a cinematic interface — animated content rails, a rich detail view with trailers and cast, genre browsing, infinite scroll, a command-palette search, and a local favorites collection. No backend required.
-
-### 🎥 Demo
-
-![ReelNova demo](docs/demo.gif)
-
-### 📸 Screenshots
-
-| Home | Movie detail |
-| --- | --- |
-| ![Home](docs/screenshots/01-home.png) | ![Detail](docs/screenshots/03-movie-detail.png) |
-
-| Search | Genres |
-| --- | --- |
-| ![Search](docs/screenshots/04-search.png) | ![Genres](docs/screenshots/05-genres.png) |
-
-> Screenshots and the demo GIF are generated automatically — see [Generating media](#-generating-media).
-
----
+<table>
+<tr><td width="50%" valign="top"><strong>Home</strong><br/><a href="docs/screenshots/01-home.png"><img width="100%" src="docs/screenshots/01-home.png" alt="ReelNova — Home"/></a></td><td width="50%" valign="top"><strong>Title details</strong><br/><a href="docs/screenshots/03-movie-detail.png"><img width="100%" src="docs/screenshots/03-movie-detail.png" alt="ReelNova — Title details"/></a></td></tr>
+<tr><td width="50%" valign="top"><strong>Search</strong><br/><a href="docs/screenshots/04-search.png"><img width="100%" src="docs/screenshots/04-search.png" alt="ReelNova — Search"/></a></td><td width="50%" valign="top"><strong>Genres</strong><br/><a href="docs/screenshots/05-genres.png"><img width="100%" src="docs/screenshots/05-genres.png" alt="ReelNova — Genres"/></a></td></tr>
+</table>
 
 ## 🚀 Features
 
